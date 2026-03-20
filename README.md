@@ -7,6 +7,8 @@
 ---
 
 ## 📸 Screenshots
+<img width="1298" height="800" alt="image" src="https://github.com/user-attachments/assets/45ae9f1e-885b-48c8-ab38-90c4ad38d465" />
+
 
 ### Login & Dashboard
 *Secure JWT-based login with role detection*
