@@ -9,25 +9,19 @@
 ## 📸 Screenshots
 
 ### Login & Dashboard
-![Login Screen](docs/screenshots/login.png)
 *Secure JWT-based login with role detection*
 
-![HR Dashboard](docs/screenshots/dashboard.png)
 *HR Manager dashboard — employee overview, payroll status, pending requests*
 
 ### Employee Management
-![Employee List](docs/screenshots/employees.png)
 *Searchable, filterable employee records with bulk actions*
 
-![Employee Profile](docs/screenshots/employee-profile.png)
 *Full employee profile — personal info, documents, payroll history*
 
 ### Payroll
-![Payroll Run](docs/screenshots/payroll.png)
 *Monthly payroll run — salary breakdown, deductions, batch processing*
 
 ### Job Rotation
-![Rotation Workflow](docs/screenshots/rotation.png)
 *Multi-step job rotation approval flow with status timeline*
 
 > 📷 **To add screenshots:** Take screenshots of your live site and save them in `docs/screenshots/` folder in this repo.
