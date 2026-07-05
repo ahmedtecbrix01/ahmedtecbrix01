@@ -2,7 +2,7 @@
 
 > A full-stack Human Resource Management System built for enterprise-scale employee lifecycle management, automated payroll processing, and structured job rotation workflows.
 
-🌐 **Live Demo:** [https://staging-hrms.tecbrix.cloud/](https://staging-hrms.tecbrix.cloud/)
+🌐 **Live Demo:** [https://app.cohrus.com/](https://app.cohrus.com/)
 
 ---
 
